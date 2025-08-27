@@ -1,0 +1,23 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(#89cff0, #ffffff);
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.title {
+  margin: 10px;
+  font-size: 2em;
+}
+
+#gameCanvas {
+  display: block;
+  margin: auto;
+  background: #e3e3e3;
+  border: 2px solid #444;
+}
+
+.ui {
+  margin-top: 10px;
+}
